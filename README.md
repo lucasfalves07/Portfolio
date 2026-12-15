@@ -1,32 +1,71 @@
-🗂️ Portfólio — Lucas Francisco Alves
+# Portfólio · Lucas Francisco Alves
 
-Site de portfólio pessoal desenvolvido com HTML, CSS e JavaScript puro, sem frameworks ou dependências externas.
+```bash
+lucas@maua:~$ whoami
+Estudante de Sistemas de Informação no Instituto Mauá de Tecnologia
+Foco em dados, IA e segurança · procurando estágio em TI
+```
 
-🌐 Acesse: lucasfalves07.github.io/Portfolio
+**Acesse:** [lucasfalves07.github.io/Portfolio](https://lucasfalves07.github.io/Portfolio)
 
-✨ Sobre o projeto
+Portfólio pessoal com visual de terminal Linux, feito em HTML, CSS e JavaScript puro, sem frameworks. É um único arquivo estático que roda direto no navegador.
 
-Este portfólio foi criado para apresentar minha trajetória acadêmica, projetos desenvolvidos, habilidades técnicas e formas de contato. O site é totalmente estático, responsivo e funciona diretamente no navegador, sem necessidade de servidor.
+---
 
-📄 Seções
-Hero — Apresentação com nome e foto
-Sobre mim — Formação, localização e idiomas
-Habilidades técnicas — Linguagens, ferramentas e metodologias
-Projetos — Cases acadêmicos e profissionais com links para o GitHub
-Certificações — Cursos e certificados obtidos
-Contato — Email, telefone, LinkedIn e GitHub
-🛠️ Tecnologias
-HTML5
-CSS3 (variáveis, grid, flexbox, animações)
-JavaScript (menu mobile, animações de scroll, background de constelações)
-Google Fonts (Playfair Display + DM Sans)
-📱 Responsividade
+## Seções
 
-O site é totalmente responsivo, com breakpoints para:
+Cada seção abre com um comando de terminal que é digitado quando ela aparece na tela.
 
-Desktop (acima de 768px)
-Tablet (até 768px)
-Mobile (até 480px)
-Mobile pequeno (até 360px)
+| Comando | Seção |
+|---|---|
+| `whoami` | Apresentação, foto e janela de código `lucas.py` |
+| `cat sobre.txt` | Formação, localidade e idiomas |
+| `ls projetos/` | Principais projetos: Resgata, Fisga e BridgeBI, com site e repositório |
+| `git log --oneline` | Experiência: Defensoria Pública de SP e Guardian (cibersegurança, IMT) |
+| `pip list` | Habilidades técnicas |
+| `ls -l certificados/` | Cursos e certificados, com a logo de cada instituição |
+| `ping lucas` | Contato: e-mail, telefone, LinkedIn e GitHub |
 
-Menu hamburguer animado para telas menores.
+## Efeitos
+
+- Fundo animado de placa de circuito, com pulsos de dados que aceleram conforme a rolagem
+- Elementos que aparecem e somem ao rolar, nos dois sentidos
+- Títulos com efeito de decodificação e barra de progresso de leitura no topo
+- Painel de "jogador" com nível e barra de XP do curso
+- Foto com inclinação 3D que acompanha o mouse
+- Um easter egg escondido (dica: é um código clássico de videogame)
+
+As animações ficam desligadas para quem ativa "reduzir movimento" no sistema.
+
+## Tecnologias
+
+- **HTML5** semântico
+- **CSS3:** variáveis, grid, flexbox, `backdrop-filter` e media queries
+- **JavaScript:** Canvas API, IntersectionObserver e `requestAnimationFrame`
+- **Fontes:** JetBrains Mono e IBM Plex Sans (Google Fonts)
+
+As imagens (foto e logos) estão embutidas no próprio HTML em base64, por isso o site não depende de outros arquivos.
+
+## Como rodar
+
+Não precisa instalar nada.
+
+```bash
+git clone https://github.com/lucasfalves07/Portfolio.git
+```
+
+Depois, abra o `index.html` no navegador.
+
+## Estrutura
+
+```
+Portfolio/
+├── index.html   # HTML, CSS, JS e imagens em um único arquivo
+└── README.md
+```
+
+## Contato
+
+- **E-mail:** lucasfalves07@gmail.com
+- **LinkedIn:** [lucas-francisco-alves](https://www.linkedin.com/in/lucas-francisco-alves/)
+- **GitHub:** [lucasfalves07](https://github.com/lucasfalves07)
