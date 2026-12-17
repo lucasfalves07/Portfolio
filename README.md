@@ -33,6 +33,8 @@ Cada seção abre com um comando de terminal que é digitado quando ela aparece 
 - Títulos com efeito de decodificação e barra de progresso de leitura no topo
 - Painel de "jogador" com nível e barra de XP do curso
 - Foto com inclinação 3D que acompanha o mouse
+- Versão em português e inglês (botão EN/PT no menu ou `?lang=en` no link)
+- Botão para baixar o currículo em PDF
 - Um easter egg escondido (dica: é um código clássico de videogame)
 
 As animações ficam desligadas para quem ativa "reduzir movimento" no sistema.
@@ -44,7 +46,7 @@ As animações ficam desligadas para quem ativa "reduzir movimento" no sistema.
 - **JavaScript:** Canvas API, IntersectionObserver e `requestAnimationFrame`
 - **Fontes:** JetBrains Mono e IBM Plex Sans (Google Fonts)
 
-As imagens (foto e logos) estão embutidas no próprio HTML em base64, por isso o site não depende de outros arquivos.
+A foto, as logos e o currículo em PDF estão embutidos no próprio HTML em base64. O único arquivo à parte é o `og.png`, a imagem que aparece quando o link é compartilhado.
 
 ## Como rodar
 
@@ -60,7 +62,8 @@ Depois, abra o `index.html` no navegador.
 
 ```
 Portfolio/
-├── index.html   # HTML, CSS, JS e imagens em um único arquivo
+├── index.html   # HTML, CSS, JS, imagens e currículo em um único arquivo
+├── og.png       # imagem de prévia do link (LinkedIn, WhatsApp)
 └── README.md
 ```
 
